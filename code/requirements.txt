@@ -1,0 +1,2 @@
+# Python 3.11+ with SQLite. All Python dependencies are in the standard library.
+# Fresh inference also requires llama.cpp and the two GGUFs pinned in README.md.
